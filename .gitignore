@@ -1,0 +1,73 @@
+# =========================
+# OS
+# =========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# =========================
+# 에디터 · IDE
+# =========================
+# VS Code (팀 공유용 추천 확장 목록은 남김)
+.vscode/*
+!.vscode/extensions.json
+
+# JetBrains (IntelliJ, PyCharm, WebStorm 등)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+
+# =========================
+# Python · FastAPI
+# =========================
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.sqlite3
+*.db
+
+# =========================
+# 기획 자료 원본 (Google Drive에서 관리)
+# =========================
+*.pptx
+*.xlsx
+*.key
+~$*
+
+# =========================
+# 기타
+# =========================
+*.log
+*.tmp
+*.swp
+.env
+.env.*
